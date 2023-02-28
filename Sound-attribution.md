@@ -4,4 +4,5 @@
 - [aspen in wind](https://freesound.org/people/juskiddink/sounds/78955/)
 
 ### voices
-- [lauren](https://youtu.be/CLhjxAdfO6I?t=97) montgom**ery, al**abama
+- lauren - mereba interview
+- val - holly hunter on conan
