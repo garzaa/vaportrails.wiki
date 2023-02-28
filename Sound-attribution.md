@@ -4,4 +4,4 @@
 - [aspen in wind](https://freesound.org/people/juskiddink/sounds/78955/)
 
 ### voices
-- [lauren](https://youtu.be/CLhjxAdfO6I?t=110) montgom**ery, al**abama
+- [lauren](https://youtu.be/CLhjxAdfO6I?t=97) montgom**ery, al**abama
