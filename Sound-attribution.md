@@ -4,5 +4,8 @@
 - [aspen in wind](https://freesound.org/people/juskiddink/sounds/78955/)
 
 ### voices
-- lauren - mereba interview
-- val - holly hunter on conan
+- lauren - mereba
+- val - mackenzie davis in halt and catch fire
+- flynn - john turturro
+- busybox - toriena
+- steven - me
