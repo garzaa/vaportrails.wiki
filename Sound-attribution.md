@@ -3,7 +3,7 @@
 - [Wind at door howling 4.wav](https://freesound.org/people/Bosk1/sounds/217186/#)
 - [aspen in wind](https://freesound.org/people/juskiddink/sounds/78955/)
 
-### voices
+### voice samples
 - lauren - mereba
 - val - mackenzie davis in halt and catch fire
 - flynn - john turturro
