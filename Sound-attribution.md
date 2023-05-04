@@ -5,9 +5,9 @@
 - [jet plane flyby](https://freesound.org/people/qubodup/sounds/189446/)
 
 ### voice samples
-- lauren - mereba
+- lauren - mereba from an interview
 - val - mackenzie davis in halt and catch fire
-- flynn - john turturro
-- busybox - toriena
+- flynn - john turturro i think on conan
+- busybox - toriena, dont remember the song
 - steven - me
 - gray - some dubstep wubs off freesound (dont remember which)
