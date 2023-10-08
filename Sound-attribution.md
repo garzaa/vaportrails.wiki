@@ -13,4 +13,4 @@
 - steven - me
 - gray - some dubstep wubs off freesound (dont remember which)
 - richter - liam howlett
-- tara - sigourney weaver
+- tara - sigourney weaver (contemporary)
