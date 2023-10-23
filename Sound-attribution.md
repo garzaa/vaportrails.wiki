@@ -14,3 +14,4 @@
 - gray - some dubstep wubs off freesound (dont remember which)
 - richter - liam howlett
 - tara - sigourney weaver (contemporary)
+- lester - tommy lee jones in no country for old men
